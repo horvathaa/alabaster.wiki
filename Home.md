@@ -1,1 +1,3 @@
 Welcome to the Alabaster wiki! Alabaster is a [PyCharm](https://www.jetbrains.com/pycharm/) plugin designed to make it faster to write programs for [Apache Beam](https://beam.apache.org/). It extends PyCharm's code completion to produce information about transforms relevant to Beam. Check out the [Installation](https://github.com/fvoichick/alabaster/wiki/Installation) page to see how to install Alabaster, and [Usage](https://github.com/fvoichick/alabaster/wiki/Usage) page to see some screenshots of the plugin in action.
+
+If you find any bugs with Alabaster, please post them on [GitHub Issues](https://github.com/fvoichick/alabaster/issues).
